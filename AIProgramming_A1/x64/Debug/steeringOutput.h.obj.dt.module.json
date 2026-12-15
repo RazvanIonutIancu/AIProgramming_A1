@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "AIProgramming_A1\\x64\\Debug\\steeringOutput.obj",
+            "outputs": [
+                "AIProgramming_A1\\x64\\Debug\\steeringOutput.h.obj.dt.module.json",
+                "AIProgramming_A1\\x64\\Debug\\steeringOutput.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
