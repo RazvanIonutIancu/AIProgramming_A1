@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": "AIProgramming_A1\\x64\\Debug\\main.obj",
+            "primary-output": "AIProgramming_A1\\x64\\Debug\\main.cpp.obj.dt.obj",
             "outputs": [
                 "AIProgramming_A1\\x64\\Debug\\main.cpp.obj.dt.module.json",
                 "AIProgramming_A1\\x64\\Debug\\main.cpp.obj.dt.d.json"

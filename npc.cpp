@@ -75,6 +75,13 @@ void Npc::Update(const KinematicSteeringOutput& steering, float deltaTime)
 	SetPosition(GetPosition() + GetLinearVelocity() * deltaTime);
 	SetRotation(GetRotation() + GetAngularVelocity() * deltaTime);
 
-	SetLinearVelocity(GetLinearVelocity() + steering.linear * deltaTime);
-	SetAngularVelocity(GetAngularVelocity() + steering.angular * deltaTime);
+	SetLinearVelocity(steering.linear);
+	SetAngularVelocity(steering.angular);
+
+	Vector2 v1 = { position.x + cosf(rotation) * 50, position.y + sinf(rotation) * 50 };
+	Vector2 v2 = { position.x + cosf(rotation - 2.5) * 50, position.y + sinf(rotation - 2.5) * 50 };
+	Vector2 v3 = { position.x + cosf(rotation + 2.5) * 50, position.y + sinf(rotation + 2.5) * 50 };
+
+	DrawTriangle(v1, v2, v3, BLACK);
+
 }

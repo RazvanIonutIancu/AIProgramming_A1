@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "AIProgramming_A1\\x64\\Debug\\database.cpp.obj.dt.obj",
+            "outputs": [
+                "AIProgramming_A1\\x64\\Debug\\database.cpp.obj.dt.module.json",
+                "AIProgramming_A1\\x64\\Debug\\database.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

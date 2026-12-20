@@ -1,5 +1,5 @@
 #pragma once
-#include "npc.h";
+#include "npc.h"
 #include "raylib.h"
 #include "raymath.h"
 #include "kinematicSteeringOutput.h"

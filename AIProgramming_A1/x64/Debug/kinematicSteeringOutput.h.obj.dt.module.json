@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": "AIProgramming_A1\\x64\\Debug\\kinematicSteeringOutput.obj",
+            "primary-output": "AIProgramming_A1\\x64\\Debug\\kinematicSteeringOutput.h.obj.dt.obj",
             "outputs": [
                 "AIProgramming_A1\\x64\\Debug\\kinematicSteeringOutput.h.obj.dt.module.json",
                 "AIProgramming_A1\\x64\\Debug\\kinematicSteeringOutput.h.obj.dt.d.json"

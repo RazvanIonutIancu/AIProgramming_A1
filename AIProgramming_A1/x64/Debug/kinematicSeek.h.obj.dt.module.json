@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": "AIProgramming_A1\\x64\\Debug\\kinematicSeek.obj",
+            "primary-output": "AIProgramming_A1\\x64\\Debug\\kinematicSeek.h.obj.dt.obj",
             "outputs": [
                 "AIProgramming_A1\\x64\\Debug\\kinematicSeek.h.obj.dt.module.json",
                 "AIProgramming_A1\\x64\\Debug\\kinematicSeek.h.obj.dt.d.json"

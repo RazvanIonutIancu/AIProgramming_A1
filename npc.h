@@ -7,10 +7,10 @@
 class Npc
 {
 private:
-	Vector2 position;
-	float rotation;
-	Vector2 linearVelocity;
-	float angularVelocity = NPC_MAX_ANGULAR_VELOCITY;
+	Vector2 position = { 960, 520 };
+	float rotation = 0;
+	Vector2 linearVelocity{ 0, 0 };
+	float angularVelocity = 0;
 
 
 

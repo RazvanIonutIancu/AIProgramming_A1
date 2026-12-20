@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": "AIProgramming_A1\\x64\\Debug\\npc.obj",
+            "primary-output": "AIProgramming_A1\\x64\\Debug\\npc.h.obj.dt.obj",
             "outputs": [
                 "AIProgramming_A1\\x64\\Debug\\npc.h.obj.dt.module.json",
                 "AIProgramming_A1\\x64\\Debug\\npc.h.obj.dt.d.json"

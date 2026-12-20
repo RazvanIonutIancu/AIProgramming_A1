@@ -1,4 +1,4 @@
-#include "npc.h";
+#include "npc.h"
 #include "raylib.h"
 #include "raymath.h"
 #include "kinematicSeek.h"
@@ -52,12 +52,30 @@ KinematicSteeringOutput KinematicSeek::GetSteering()
 
 	KinematicSteeringOutput result;
 
-	result.linear = target.GetPosition();
-	Vector2Normalize(result.linear);
-	result.linear *= NPC_MAX_LINEAR_VELOCITY;
+	Vector2 direction = Vector2Subtract(target.GetPosition(), character.GetPosition());
 
-	Vector2 dPosition = target.GetPosition() - character.GetPosition();
-	result.angular = atan2f(dPosition.y, dPosition.x);
+	// This clamps it to max linear velocity too
+	result.linear = Vector2Scale(Vector2Normalize(direction), NPC_MAX_LINEAR_VELOCITY);
+
+
+	// Rotation
+	float desiredRotation = atan2f(direction.y, direction.x);
+
+
+	float rotationDifference = desiredRotation - character.GetRotation();
+
+	// Get smallest rotation
+	while (rotationDifference > PI)
+	{
+		rotationDifference -= 2.0f * PI;
+	}
+	while (rotationDifference < -PI)
+	{
+		rotationDifference += 2.0f * PI;
+	}
+
+
+	result.angular = Clamp(rotationDifference, -NPC_MAX_ANGULAR_VELOCITY, NPC_MAX_ANGULAR_VELOCITY);
 
 	return result;
 }

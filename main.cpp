@@ -1,6 +1,6 @@
-
-
 #include "raylib.h"
+#include "game.h"
+#include "database.h"
 
 
 
@@ -10,11 +10,15 @@ int main()
     SetConfigFlags(FLAG_VSYNC_HINT | FLAG_WINDOW_HIGHDPI);
 
     // Create the window and OpenGL context
-    InitWindow(800, 600, "Hello Raylib");
+    InitWindow(1920, 1080, "Hello Raylib");
 
 
     // Load a texture from the resources directory
-    Texture wabbit = LoadTexture("wabbit_alpha.png");
+    //Texture wabbit = LoadTexture("wabbit_alpha.png");
+
+    Database database;
+    database.AddNpc();
+
 
     // game loop
     while (!WindowShouldClose())        // run the loop until the user presses ESCAPE or presses the Close button on the window
@@ -23,13 +27,15 @@ int main()
         BeginDrawing();
 
         // Setup the back buffer for drawing (clear color and depth buffers)
-        ClearBackground(BLACK);
+        ClearBackground(WHITE);
+
+        Game(database);
 
         // draw some text using the default font
-        DrawText("Hello Raylib", 200, 200, 20, WHITE);
+        //DrawText("Hello Raylib", 200, 200, 20, WHITE);
 
         // draw our texture to the screen
-        DrawTexture(wabbit, 400, 200, WHITE);
+        //DrawTexture(wabbit, 400, 200, WHITE);
 
         // end the frame and get ready for the next one  (display frame, poll input, etc...)
         EndDrawing();
@@ -37,7 +43,7 @@ int main()
 
     // cleanup
     // unload our texture so it can be cleaned up
-    UnloadTexture(wabbit);
+    //UnloadTexture(wabbit);
 
     // destroy the window and cleanup the OpenGL context
     CloseWindow();
