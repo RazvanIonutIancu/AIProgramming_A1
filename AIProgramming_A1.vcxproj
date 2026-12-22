@@ -145,6 +145,8 @@
   <ItemGroup>
     <ClCompile Include="database.cpp" />
     <ClCompile Include="game.cpp" />
+    <ClCompile Include="kinematicArrive.cpp" />
+    <ClCompile Include="kinematicFlee.cpp" />
     <ClCompile Include="kinematicSeek.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="npc.cpp" />
@@ -153,6 +155,8 @@
     <ClInclude Include="database.h" />
     <ClInclude Include="game.h" />
     <ClInclude Include="globals.h" />
+    <ClInclude Include="kinematicArrive.h" />
+    <ClInclude Include="kinematicFlee.h" />
     <ClInclude Include="kinematicSeek.h" />
     <ClInclude Include="npc.h" />
     <ClInclude Include="kinematicSteeringOutput.h" />

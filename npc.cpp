@@ -59,7 +59,12 @@ float Npc::GetAngularVelocity() const
 
 void Npc::SetAngularVelocity(float newSpeed)
 {
-	angularVelocity = Clamp(newSpeed, -NPC_MAX_ANGULAR_VELOCITY, NPC_MAX_ANGULAR_VELOCITY);
+	angularVelocity = newSpeed;
+}
+
+Vector2 Npc::GetFrontalVertex()
+{
+	return { position.x + cosf(rotation) * 50, position.y + sinf(rotation) * 50 };
 }
 
 /////////////////////////////////////
@@ -74,14 +79,28 @@ void Npc::Update(const KinematicSteeringOutput& steering, float deltaTime)
 {
 	SetPosition(GetPosition() + GetLinearVelocity() * deltaTime);
 	SetRotation(GetRotation() + GetAngularVelocity() * deltaTime);
+	
+	// Easy but manual is more fun
+	//Vector2 newVelocity = Vector2MoveTowards(GetLinearVelocity(), steering.linear, NPC_LINEAR_ACCELERATION * deltaTime);
+	//SetLinearVelocity(newVelocity);
+	
+	// This
+	if (Vector2Length(steering.linear) > Vector2Length(GetLinearVelocity()) + NPC_LINEAR_ACCELERATION * deltaTime)
+	{
+		Vector2 direction = Vector2Normalize(Vector2Subtract(steering.linear, GetLinearVelocity()));
+		SetLinearVelocity(Vector2Add(GetLinearVelocity(), Vector2Scale(direction, NPC_LINEAR_ACCELERATION * deltaTime)));
+	}
+	else
+	{
+		SetLinearVelocity(steering.linear);
+	}
 
-	SetLinearVelocity(steering.linear);
 	SetAngularVelocity(steering.angular);
 
-	Vector2 v1 = { position.x + cosf(rotation) * 50, position.y + sinf(rotation) * 50 };
+	//Vector2 v1 = GetFrontalVertex();
 	Vector2 v2 = { position.x + cosf(rotation - 2.5) * 50, position.y + sinf(rotation - 2.5) * 50 };
 	Vector2 v3 = { position.x + cosf(rotation + 2.5) * 50, position.y + sinf(rotation + 2.5) * 50 };
 
-	DrawTriangle(v1, v2, v3, BLACK);
+	DrawTriangle(GetFrontalVertex(), v2, v3, BLACK);
 
 }

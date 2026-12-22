@@ -10,7 +10,7 @@ private:
 	Vector2 position = { 960, 520 };
 	float rotation = 0;
 	Vector2 linearVelocity{ 0, 0 };
-	float angularVelocity = 0;
+	float angularVelocity = 2.0f;
 
 
 
@@ -39,6 +39,7 @@ public:
 	float GetAngularVelocity() const;
 	void SetAngularVelocity(float newSpeed);
 
+	Vector2 GetFrontalVertex();
 
 
 
