@@ -6,6 +6,10 @@
 #include "kinematicArrive.h"
 #include "database.h"
 
+//#define SEEK
+//#define FLEE
+#define ARRIVE
+
 
 
 bool isLeft = true;
@@ -22,17 +26,26 @@ void Game(Database& database)
 		targetNpc.SetPosition(Vector2{ 50, 540 });
 		DrawCircle(targetNpc.GetPosition().x, targetNpc.GetPosition().y, 10, BLACK);
 
+#ifndef FLEE
+
 		// Seek
 		if (database.GetNpc(0).GetPosition().x <= targetNpc.GetPosition().x + 75)
 		{
 			isLeft = false;
 		}
 
+#endif // !FLEE
+
+
+#ifdef FLEE
 		// Flee
-		//if (database.GetNpc(0).GetPosition().x > 1500)
-		//{
-		//	isLeft = false;
-		//}
+		if (database.GetNpc(0).GetPosition().x > 1500)
+		{
+			isLeft = false;
+		}
+
+#endif // FLEE
+
 
 	}
 	else
@@ -53,10 +66,17 @@ void Game(Database& database)
 		//}
 	}
 
+#ifdef SEEK
+	KinematicSeek kinematicTest;
+#endif // SEEK
 
-	//KinematicSeek kinematicTest;
-	//KinematicFlee kinematicTest;
+#ifdef FLEE
+	KinematicFlee kinematicTest;
+#endif // FLEE
+
+#ifdef ARRIVE
 	KinematicArrive kinematicTest;
+#endif // ARRIVE
 
 	kinematicTest.SetCharacter(database.GetNpc(0));
 	kinematicTest.SetTarget(targetNpc);

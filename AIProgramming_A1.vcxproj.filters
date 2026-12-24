@@ -62,5 +62,8 @@
     <ClInclude Include="kinematicArrive.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="iKinematicTest.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

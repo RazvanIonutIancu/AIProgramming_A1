@@ -158,6 +158,7 @@
     <ClInclude Include="kinematicArrive.h" />
     <ClInclude Include="kinematicFlee.h" />
     <ClInclude Include="kinematicSeek.h" />
+    <ClInclude Include="iKinematicTest.h" />
     <ClInclude Include="npc.h" />
     <ClInclude Include="kinematicSteeringOutput.h" />
   </ItemGroup>
