@@ -7,7 +7,7 @@
 class Npc
 {
 private:
-	Vector2 position = { 960, 520 };
+	Vector2 position = { SCREEN_WIDTH * 0.2f, SCREEN_HEIGHT * 0.5f };
 	float rotation = 0;
 	Vector2 linearVelocity{ 0, 0 };
 	float angularVelocity = 2.0f;
@@ -40,6 +40,8 @@ public:
 	void SetAngularVelocity(float newSpeed);
 
 	Vector2 GetFrontalVertex();
+
+	Vector2 GetFrontalVector();
 
 
 

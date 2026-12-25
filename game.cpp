@@ -4,11 +4,13 @@
 #include "kinematicSeek.h"
 #include "kinematicFlee.h"
 #include "kinematicArrive.h"
+#include "kinematicWander.h"
 #include "database.h"
 
 //#define SEEK
-#define FLEE
+//#define FLEE
 //#define ARRIVE
+#define WANDER
 
 
 
@@ -85,6 +87,14 @@ void Game(Database& database)
 #ifdef ARRIVE
 	KinematicArrive kinematicTest;
 #endif // ARRIVE
+
+#ifdef WANDER
+
+	KinematicWander kinematicTest;
+		
+#endif // WANDER
+
+
 
 	kinematicTest.SetCharacter(database.GetNpc(0));
 	kinematicTest.SetTarget(targetNpc);

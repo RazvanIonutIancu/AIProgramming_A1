@@ -18,6 +18,7 @@ int main()
 
     Database database;
     database.AddNpc();
+    database.AddNpc();
 
 
     // game loop

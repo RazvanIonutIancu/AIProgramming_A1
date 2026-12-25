@@ -38,9 +38,63 @@ void KinematicWander::SetTarget(Npc newTarget)
 }
 
 
-float KinematicWander::GetMaxRotation()
+
+
+
+
+
+float KinematicWander::GetWanderOffset()
 {
-	return maxRotation;
+	return wanderOffset;
+}
+
+float KinematicWander::GetWanderRadius()
+{
+	return wanderRadius;
+}
+
+float KinematicWander::GetWanderRate()
+{
+	return wanderRate;
+}
+
+float KinematicWander::GetWanderOrientation()
+{
+	return wanderOrientation;
+}
+
+float KinematicWander::GetMaxAcceleration()
+{
+	return maxAcceleration;
+}
+
+
+
+
+
+void KinematicWander::SetWanderOffset(float newValue)
+{
+	wanderOffset = newValue;
+}
+
+void KinematicWander::SetWanderRadius(float newValue)
+{
+	wanderRadius = newValue;
+}
+
+void KinematicWander::SetWanderRate(float newValue)
+{
+	wanderRate = newValue;
+}
+
+void KinematicWander::SetWanderOrientation(float newValue)
+{
+	wanderOrientation = newValue;
+}
+
+void KinematicWander::SetMaxAcceleration(float newValue)
+{
+	maxAcceleration = newValue;
 }
 
 
@@ -53,22 +107,43 @@ float KinematicWander::GetMaxRotation()
 /////////////////////////////////////
 
 
+// Generates random value between -1 and 1, leans towards 0
+float KinematicWander::GetRandomBinomial()
+{
+	float first = (float)GetRandomValue(0, 100) / 100.0f;
+	float second = (float)GetRandomValue(0, 100) / 100.0f;
+	return first - second;
+}
+
+
+
+
+
 
 KinematicSteeringOutput KinematicWander::GetSteering()
 {
 
 	KinematicSteeringOutput result;
 
-	Vector2 characterDirection = Vector2Subtract(character.GetFrontalVertex(), character.GetPosition());
-	Vector2 directionToTarget = Vector2Subtract(target.GetPosition(), character.GetPosition());
+	// Update wander orientation
+	SetWanderOrientation(GetWanderOrientation() + GetRandomBinomial() * GetWanderRate());
 
+	// Calculate the combined target orientation
+	float targetOrientation = GetWanderOrientation() + character.GetRotation();
 
-	// This clamps it to max linear velocity too
-	result.linear = Vector2Scale(Vector2Normalize(characterDirection), NPC_MAX_LINEAR_VELOCITY);
+	// Calculate the center of the wander circle
+	Vector2 targetPosition = character.GetPosition() + Vector2Scale(character.GetFrontalVector(), GetWanderOffset());
 
+	// Calculate the target location
+	Vector2 orientationVector = { cosf(targetOrientation), sinf(targetOrientation) };
+	targetPosition += GetWanderRadius() * orientationVector;
+
+	target.SetPosition(targetPosition);
+
+	Vector2 targetDirection = Vector2Subtract(target.GetPosition(), character.GetPosition());
 
 	// Rotation
-	float desiredRotation = atan2f(directionToTarget.y, directionToTarget.x);
+	float desiredRotation = atan2f(targetDirection.y, targetDirection.x);
 	float rotationDifference = desiredRotation - character.GetRotation();
 
 	// Get smallest rotation
@@ -81,11 +156,12 @@ KinematicSteeringOutput KinematicWander::GetSteering()
 		rotationDifference += 2.0f * PI;
 	}
 
+	result.angular = rotationDifference;
 
-	result.angular = Clamp(rotationDifference * NPC_ANGULAR_VELOCITY_MULTIPLIER, -NPC_MAX_ANGULAR_VELOCITY, NPC_MAX_ANGULAR_VELOCITY);
-
+	result.linear = Vector2Scale(character.GetFrontalVector(), GetMaxAcceleration());
 	
 
 
 	return result;
 }
+

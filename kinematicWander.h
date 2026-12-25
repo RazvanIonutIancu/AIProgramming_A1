@@ -14,7 +14,12 @@ class KinematicWander
 	Npc character;
 	Npc target;
 
-	float maxRotation = 0.35f;
+	float wanderOffset = 500.0f;
+	float wanderRadius = 500.0f;
+	float wanderRate = 1.5f;
+	float wanderOrientation = 0.0f;
+	float maxAcceleration = NPC_LINEAR_ACCELERATION * 0.2f;
+
 
 
 public:
@@ -36,7 +41,17 @@ public:
 	Npc GetTarget();
 	void SetTarget(Npc newTarget);
 
-	float GetMaxRotation();
+	float GetWanderOffset();
+	float GetWanderRadius();
+	float GetWanderRate();
+	float GetWanderOrientation();
+	float GetMaxAcceleration();
+
+	void SetWanderOffset(float newValue);
+	void SetWanderRadius(float newValue);
+	void SetWanderRate(float newValue);
+	void SetWanderOrientation(float newValue);
+	void SetMaxAcceleration(float newValue);
 
 
 	/////////////////////////////////////
@@ -49,10 +64,10 @@ public:
 
 
 
+	float GetRandomBinomial();
 
 
 	KinematicSteeringOutput GetSteering();
-
 
 
 

@@ -67,6 +67,13 @@ Vector2 Npc::GetFrontalVertex()
 	return { position.x + cosf(rotation) * 50, position.y + sinf(rotation) * 50 };
 }
 
+Vector2 Npc::GetFrontalVector()
+{
+	Vector2 frontVector = { cosf(rotation), sinf(rotation) };
+
+	return Vector2Normalize(frontVector);
+}
+
 /////////////////////////////////////
 /////////////////////////////////////
 // 
