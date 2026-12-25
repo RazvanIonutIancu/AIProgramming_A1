@@ -148,6 +148,7 @@
     <ClCompile Include="kinematicArrive.cpp" />
     <ClCompile Include="kinematicFlee.cpp" />
     <ClCompile Include="kinematicSeek.cpp" />
+    <ClCompile Include="kinematicWander.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="npc.cpp" />
   </ItemGroup>
@@ -158,7 +159,7 @@
     <ClInclude Include="kinematicArrive.h" />
     <ClInclude Include="kinematicFlee.h" />
     <ClInclude Include="kinematicSeek.h" />
-    <ClInclude Include="iKinematicTest.h" />
+    <ClInclude Include="kinematicWander.h" />
     <ClInclude Include="npc.h" />
     <ClInclude Include="kinematicSteeringOutput.h" />
   </ItemGroup>

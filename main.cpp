@@ -10,7 +10,7 @@ int main()
     SetConfigFlags(FLAG_VSYNC_HINT | FLAG_WINDOW_HIGHDPI);
 
     // Create the window and OpenGL context
-    InitWindow(1920, 1080, "Hello Raylib");
+    InitWindow(SCREEN_WIDTH, SCREEN_HEIGHT, "Hello Raylib");
 
 
     // Load a texture from the resources directory

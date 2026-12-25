@@ -7,8 +7,8 @@
 #include "database.h"
 
 //#define SEEK
-//#define FLEE
-#define ARRIVE
+#define FLEE
+//#define ARRIVE
 
 
 
@@ -23,7 +23,7 @@ void Game(Database& database)
 
 	if (isLeft)
 	{
-		targetNpc.SetPosition(Vector2{ 50, 540 });
+		targetNpc.SetPosition(Vector2{ 150.0f, SCREEN_HEIGHT * 0.5f });
 		DrawCircle(targetNpc.GetPosition().x, targetNpc.GetPosition().y, 10, BLACK);
 
 #ifndef FLEE
@@ -39,7 +39,7 @@ void Game(Database& database)
 
 #ifdef FLEE
 		// Flee
-		if (database.GetNpc(0).GetPosition().x > 1500)
+		if (database.GetNpc(0).GetPosition().x > SCREEN_WIDTH * 0.7f)
 		{
 			isLeft = false;
 		}
@@ -50,8 +50,10 @@ void Game(Database& database)
 	}
 	else
 	{
-		targetNpc.SetPosition(Vector2{ 1870, 540 });
+		targetNpc.SetPosition(Vector2{ SCREEN_WIDTH - 150.0f, SCREEN_HEIGHT * 0.5f });
 		DrawCircle(targetNpc.GetPosition().x, targetNpc.GetPosition().y, 10, BLACK);
+
+#ifndef FLEE
 
 		// Seek
 		if (database.GetNpc(0).GetPosition().x >= targetNpc.GetPosition().x - 75)
@@ -59,11 +61,17 @@ void Game(Database& database)
 			isLeft = true;
 		}
 
+#endif // !FLEE
+#ifdef FLEE
+
 		// Flee
-		//if (database.GetNpc(0).GetPosition().x < 400)
-		//{
-		//	isLeft = true;
-		//}
+		if (database.GetNpc(0).GetPosition().x < SCREEN_WIDTH * 0.3f)
+		{
+			isLeft = true;
+		}
+
+#endif // FLEE
+
 	}
 
 #ifdef SEEK

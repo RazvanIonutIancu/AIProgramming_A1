@@ -36,6 +36,9 @@
     <ClCompile Include="kinematicArrive.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="kinematicWander.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="npc.h">
@@ -62,7 +65,7 @@
     <ClInclude Include="kinematicArrive.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="iKinematicTest.h">
+    <ClInclude Include="kinematicWander.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

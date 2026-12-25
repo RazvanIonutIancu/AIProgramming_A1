@@ -3,11 +3,10 @@
 #include "raylib.h"
 #include "raymath.h"
 #include "kinematicSteeringOutput.h"
-#include "iKinematicTest.h"
 
 
 
-class KinematicFlee : public IKinematicTest
+class KinematicFlee
 {
 	Npc character;
 	Npc target;
