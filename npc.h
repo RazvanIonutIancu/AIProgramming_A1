@@ -7,10 +7,10 @@
 class Npc
 {
 private:
-	Vector2 position = { SCREEN_WIDTH * 0.2f, SCREEN_HEIGHT * 0.5f };
+	Vector2 position = { SCREEN_WIDTH * 0.5f, SCREEN_HEIGHT * 0.8f };
 	float rotation = 0;
 	Vector2 linearVelocity{ 0, 0 };
-	float angularVelocity = 2.0f;
+	float angularVelocity = 0.0f;
 
 
 

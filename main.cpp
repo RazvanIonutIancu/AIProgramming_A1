@@ -3,7 +3,6 @@
 #include "database.h"
 
 
-
 int main()
 {
     // Tell the window to use vsync and work on high DPI displays
@@ -19,6 +18,8 @@ int main()
     Database database;
     database.AddNpc();
     database.AddNpc();
+    database.GetNpc(1).SetPosition(Vector2(SCREEN_WIDTH * 0.5f, SCREEN_HEIGHT * 0.1f));
+    database.GetNpc(1).SetAngularVelocity(100.f);
 
 
     // game loop
@@ -31,6 +32,8 @@ int main()
         ClearBackground(WHITE);
 
         Game(database);
+
+
 
         // draw some text using the default font
         //DrawText("Hello Raylib", 200, 200, 20, WHITE);

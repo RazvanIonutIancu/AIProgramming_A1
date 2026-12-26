@@ -2,21 +2,26 @@
 #include "kinematicSteeringOutput.h"
 #include "npc.h"
 #include "kinematicSeek.h"
+#include "kinematicLinearSeek.h"
 #include "kinematicFlee.h"
 #include "kinematicArrive.h"
 #include "kinematicWander.h"
+#include "kinematicPursue.h"
 #include "database.h"
 
 //#define SEEK
 //#define FLEE
 //#define ARRIVE
-#define WANDER
+//#define WANDER
+
+#define PURSUE
+//#define EVADE
 
 
 
 bool isLeft = true;
 
-
+#if !defined(PURSUE) && !defined(EVADE)  
 void Game(Database& database)
 {
 	float deltaTime = GetFrameTime();
@@ -101,3 +106,48 @@ void Game(Database& database)
 
 	database.GetNpc(0).Update(kinematicTest.GetSteering(), deltaTime);
 }
+#endif // !PURSUE !EVADE
+
+
+
+
+
+
+
+#if defined(PURSUE)
+void Game(Database& database)
+{
+	float deltaTime = GetFrameTime();
+	Npc targetPos;
+
+
+
+
+	if (isLeft)
+	{
+		targetPos.SetPosition(Vector2(SCREEN_WIDTH * 0.1f, SCREEN_HEIGHT * 0.1f));
+		if (database.GetNpc(1).GetPosition().x <= targetPos.GetPosition().x)
+		{
+			isLeft = false;
+		}
+	}
+	else
+	{
+		targetPos.SetPosition(Vector2(SCREEN_WIDTH * 0.9f, SCREEN_HEIGHT * 0.1f));
+		if (database.GetNpc(1).GetPosition().x >= targetPos.GetPosition().x)
+		{
+			isLeft = true;
+		}
+	}
+
+	// Make the targetnpc move continuously
+	KinematicLinearSeek seekTargetNpc = KinematicLinearSeek(database.GetNpc(1), targetPos);
+	database.GetNpc(1).Update(seekTargetNpc.GetSteering(), deltaTime);
+
+
+	// Pursue the targetNpc
+
+
+
+}
+#endif

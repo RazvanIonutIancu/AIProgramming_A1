@@ -3,48 +3,68 @@
   "WorkspaceRootPath": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicWander.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicWander.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicWander.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicWander.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSteeringOutput.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicSteeringOutput.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicArrive.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicArrive.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicLinearSeek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicLinearSeek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicLinearSeek.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicLinearSeek.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\Npc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:Npc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicPursue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicPursue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\npc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:npc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSeek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicSeek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\Npc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:Npc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicPursue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicPursue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSeek.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicSeek.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSeek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicSeek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\globals.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:globals.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicWander.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicWander.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicArrive.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicArrive.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicWander.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicWander.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSteeringOutput.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicSteeringOutput.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\database.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -57,10 +77,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicFlee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:kinematicFlee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|solutionrelative:game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8E8AD2D9-182E-4248-996E-4D091F391837}|AIProgramming_A1.vcxproj|C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicFlee.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -77,26 +93,40 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 217,
-          "SelectedChildIndex": 0,
+          "DockedWidth": 210,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "kinematicWander.cpp",
-              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicWander.cpp",
-              "RelativeDocumentMoniker": "kinematicWander.cpp",
-              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicWander.cpp",
-              "RelativeToolTip": "kinematicWander.cpp",
-              "ViewState": "AgIAAHQAAAAAAAAAAAAQwJ0AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "kinematicLinearSeek.cpp",
+              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicLinearSeek.cpp",
+              "RelativeDocumentMoniker": "kinematicLinearSeek.cpp",
+              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicLinearSeek.cpp",
+              "RelativeToolTip": "kinematicLinearSeek.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAA8AAABsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-25T12:13:06.432Z",
+              "WhenOpened": "2026-12-26T15:15:39.3Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
+              "Title": "kinematicPursue.cpp",
+              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicPursue.cpp",
+              "RelativeDocumentMoniker": "kinematicPursue.cpp",
+              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicPursue.cpp",
+              "RelativeToolTip": "kinematicPursue.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-26T15:03:52.367Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "kinematicArrive.cpp",
               "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicArrive.cpp",
               "RelativeDocumentMoniker": "kinematicArrive.cpp",
@@ -110,13 +140,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "main.cpp",
               "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\main.cpp",
               "RelativeDocumentMoniker": "main.cpp",
               "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\main.cpp",
               "RelativeToolTip": "main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-02T10:02:19.65Z",
               "EditorCaption": "",
@@ -124,13 +154,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "game.cpp",
               "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\game.cpp",
               "RelativeDocumentMoniker": "game.cpp",
               "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\game.cpp",
               "RelativeToolTip": "game.cpp",
-              "ViewState": "AgIAADwAAAAAAAAAAAAAAGIAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAswIgAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-17T15:27:49.07Z",
               "EditorCaption": "",
@@ -138,7 +168,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 16,
               "Title": "database.cpp",
               "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\database.cpp",
               "RelativeDocumentMoniker": "database.cpp",
@@ -147,7 +177,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-17T15:55:59.555Z",
-              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
@@ -158,7 +187,7 @@
               "RelativeDocumentMoniker": "npc.cpp",
               "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\npc.cpp",
               "RelativeToolTip": "npc.cpp",
-              "ViewState": "AgIAAEQAAAAAAAAAAAD4v1EAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAEQAAAAAAAAAAAD4v3EAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-04T16:04:21.36Z",
               "EditorCaption": "",
@@ -166,7 +195,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 11,
+              "Title": "kinematicWander.cpp",
+              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicWander.cpp",
+              "RelativeDocumentMoniker": "kinematicWander.cpp",
+              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicWander.cpp",
+              "RelativeToolTip": "kinematicWander.cpp",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAQwJkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-25T12:13:06.432Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "kinematicFlee.cpp",
               "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicFlee.cpp",
               "RelativeDocumentMoniker": "kinematicFlee.cpp",
@@ -176,16 +219,85 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-22T14:10:41.111Z",
               "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "kinematicSeek.cpp",
+              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSeek.cpp",
+              "RelativeDocumentMoniker": "kinematicSeek.cpp",
+              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSeek.cpp",
+              "RelativeToolTip": "kinematicSeek.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAWwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-15T14:40:37.657Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
             }
           ]
         },
         {
-          "DockedWidth": 203,
+          "DockedWidth": 210,
           "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
+              "Title": "kinematicLinearSeek.h",
+              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicLinearSeek.h",
+              "RelativeDocumentMoniker": "kinematicLinearSeek.h",
+              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicLinearSeek.h",
+              "RelativeToolTip": "kinematicLinearSeek.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-26T15:15:49.401Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "kinematicPursue.h",
+              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicPursue.h",
+              "RelativeDocumentMoniker": "kinematicPursue.h",
+              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicPursue.h",
+              "RelativeToolTip": "kinematicPursue.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-26T15:03:09.723Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "kinematicSteeringOutput.h",
+              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSteeringOutput.h",
+              "RelativeDocumentMoniker": "kinematicSteeringOutput.h",
+              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSteeringOutput.h",
+              "RelativeToolTip": "kinematicSteeringOutput.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-15T12:05:47.231Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "kinematicSeek.h",
+              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSeek.h",
+              "RelativeDocumentMoniker": "kinematicSeek.h",
+              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSeek.h",
+              "RelativeToolTip": "kinematicSeek.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-15T14:23:57.875Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "kinematicWander.h",
               "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicWander.h",
               "RelativeDocumentMoniker": "kinematicWander.h",
@@ -199,70 +311,29 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "kinematicSteeringOutput.h",
-              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSteeringOutput.h",
-              "RelativeDocumentMoniker": "kinematicSteeringOutput.h",
-              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSteeringOutput.h",
-              "RelativeToolTip": "kinematicSteeringOutput.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-15T12:05:47.231Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "kinematicSeek.h",
-              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSeek.h",
-              "RelativeDocumentMoniker": "kinematicSeek.h",
-              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSeek.h",
-              "RelativeToolTip": "kinematicSeek.h",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-15T14:23:57.875Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 12,
               "Title": "game.h",
               "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\game.h",
               "RelativeDocumentMoniker": "game.h",
               "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\game.h",
               "RelativeToolTip": "game.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-20T13:10:07.711Z",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "npc.h",
-              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\npc.h",
-              "RelativeDocumentMoniker": "npc.h",
-              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\npc.h",
-              "RelativeToolTip": "npc.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-04T16:33:54.96Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "kinematicSeek.cpp",
-              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSeek.cpp",
-              "RelativeDocumentMoniker": "kinematicSeek.cpp",
-              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicSeek.cpp",
-              "RelativeToolTip": "kinematicSeek.cpp",
-              "ViewState": "AgIAACkAAAAAAAAAAAAIwFAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-15T14:40:37.657Z",
+              "DocumentIndex": 5,
+              "Title": "npc.h",
+              "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\npc.h",
+              "RelativeDocumentMoniker": "npc.h",
+              "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\npc.h",
+              "RelativeToolTip": "npc.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-04T16:33:54.96Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"
             },
@@ -274,7 +345,7 @@
               "RelativeDocumentMoniker": "globals.h",
               "ToolTip": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\globals.h",
               "RelativeToolTip": "globals.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-15T12:35:52.002Z",
               "EditorCaption": "",
@@ -282,7 +353,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 17,
               "Title": "kinematicArrive.h",
               "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicArrive.h",
               "RelativeDocumentMoniker": "kinematicArrive.h",
@@ -291,12 +362,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-22T14:22:22.167Z",
-              "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 18,
               "Title": "kinematicFlee.h",
               "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\kinematicFlee.h",
               "RelativeDocumentMoniker": "kinematicFlee.h",
@@ -309,7 +379,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 20,
               "Title": "database.h",
               "DocumentMoniker": "C:\\Users\\Zacku\\Documents\\- School Projects\\AIProgramming_A1\\database.h",
               "RelativeDocumentMoniker": "database.h",
