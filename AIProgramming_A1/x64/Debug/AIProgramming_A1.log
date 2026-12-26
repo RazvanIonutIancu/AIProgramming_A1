@@ -1,6 +1,4 @@
-﻿  game.cpp
-  main.cpp
-C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\main.cpp(12,30): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
-C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\main.cpp(12,16): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
-  Generating Code...
+﻿  kinematicSeek.cpp
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\kinematicSeek.cpp(52,57): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\kinematicSeek.cpp(52,33): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
   AIProgramming_A1.vcxproj -> C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\x64\Debug\AIProgramming_A1.exe

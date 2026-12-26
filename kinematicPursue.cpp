@@ -3,6 +3,7 @@
 #include "raymath.h"
 #include "kinematicPursue.h"
 #include "kinematicSteeringOutput.h"
+#include "kinematicSeek.h"
 
 
 
@@ -50,32 +51,30 @@ void KinematicPursue::SetTarget(Npc newTarget)
 KinematicSteeringOutput KinematicPursue::GetSteering()
 {
 
-	KinematicSteeringOutput result;
+	float maxPrediction = 1.0f;
+	float prediction = 0.0f;
 
-	Vector2 characterDirection = Vector2Subtract(character.GetFrontalVertex(), character.GetPosition());
-	Vector2 directionToTarget = Vector2Subtract(target.GetPosition(), character.GetPosition());
-
-
-	// This clamps it to max linear velocity too
-	result.linear = Vector2Scale(Vector2Normalize(characterDirection), NPC_MAX_LINEAR_VELOCITY);
+	Vector2 direction = target.GetPosition() - character.GetPosition();
+	float distance = Vector2Length(direction);
 
 
-	// Rotation
-	float desiredRotation = atan2f(directionToTarget.y, directionToTarget.x);
-	float rotationDifference = desiredRotation - character.GetRotation();
+	float speed = Vector2Length(character.GetLinearVelocity());
 
-	// Get smallest rotation
-	while (rotationDifference > PI)
+	if (speed <= distance / maxPrediction)
 	{
-		rotationDifference -= 2.0f * PI;
+		prediction = maxPrediction;
 	}
-	while (rotationDifference < -PI)
+	else
 	{
-		rotationDifference += 2.0f * PI;
+		prediction = distance / speed;
 	}
 
+	KinematicSeek seek;
+	seek.SetCharacter(character);
+	seek.SetTarget(target);
+	seek.GetTarget().SetPosition(Vector2Add(seek.GetTarget().GetPosition(), Vector2Scale(seek.GetTarget().GetLinearVelocity(), prediction)));
 
-	result.angular = Clamp(rotationDifference * NPC_ANGULAR_VELOCITY_MULTIPLIER, -NPC_MAX_ANGULAR_VELOCITY, NPC_MAX_ANGULAR_VELOCITY);
 
-	return result;
+
+	return seek.GetSteering();
 }

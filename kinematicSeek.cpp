@@ -49,6 +49,8 @@ void KinematicSeek::SetTarget(Npc newTarget)
 
 KinematicSteeringOutput KinematicSeek::GetSteering()
 {
+	DrawCircle(target.GetPosition().x, target.GetPosition().y, 10, RED);
+
 
 	KinematicSteeringOutput result;
 

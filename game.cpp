@@ -146,8 +146,12 @@ void Game(Database& database)
 
 
 	// Pursue the targetNpc
+	KinematicPursue pursue;
+	pursue.SetCharacter(database.GetNpc(0));
+	pursue.SetTarget(database.GetNpc(1));
 
 
+	database.GetNpc(0).Update(pursue.GetSteering(), deltaTime);
 
 }
 #endif

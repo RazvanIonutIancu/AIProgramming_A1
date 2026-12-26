@@ -17,7 +17,8 @@
             "c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt.h",
             "c:\\users\\zacku\\documents\\- school projects\\aiprogramming_a1\\globals.h",
             "c:\\users\\zacku\\documents\\- school projects\\aiprogramming_a1\\kinematicsteeringoutput.h",
-            "c:\\users\\zacku\\documents\\- school projects\\aiprogramming_a1\\kinematicpursue.h"
+            "c:\\users\\zacku\\documents\\- school projects\\aiprogramming_a1\\kinematicpursue.h",
+            "c:\\users\\zacku\\documents\\- school projects\\aiprogramming_a1\\kinematicseek.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
