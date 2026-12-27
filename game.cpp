@@ -19,7 +19,7 @@
 
 
 
-bool isLeft = true;
+bool isLeft = false;
 
 #if !defined(PURSUE) && !defined(EVADE)  
 void Game(Database& database)

@@ -10,6 +10,7 @@ class KinematicPursue
 {
 	Npc character;
 	Npc target;
+	float maxPrediction = 3.0f;
 
 public:
 

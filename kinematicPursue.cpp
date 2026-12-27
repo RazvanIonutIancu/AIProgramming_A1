@@ -51,7 +51,6 @@ void KinematicPursue::SetTarget(Npc newTarget)
 KinematicSteeringOutput KinematicPursue::GetSteering()
 {
 
-	float maxPrediction = 1.0f;
 	float prediction = 0.0f;
 
 	Vector2 direction = target.GetPosition() - character.GetPosition();
@@ -71,10 +70,17 @@ KinematicSteeringOutput KinematicPursue::GetSteering()
 
 	KinematicSeek seek;
 	seek.SetCharacter(character);
-	seek.SetTarget(target);
-	seek.GetTarget().SetPosition(Vector2Add(seek.GetTarget().GetPosition(), Vector2Scale(seek.GetTarget().GetLinearVelocity(), prediction)));
 
+	Npc targetPos;
+	targetPos.SetPosition(Vector2Add(target.GetPosition(), Vector2Scale(target.GetLinearVelocity(), prediction)));
+	seek.SetTarget(targetPos);
 
+	TraceLog(LOG_INFO, "Target X: %f", target.GetPosition().x);
+	TraceLog(LOG_INFO, "Target velocity X: %f", target.GetLinearVelocity().x);
+	TraceLog(LOG_INFO, "Prediction: %f", prediction);
+
+	TraceLog(LOG_INFO, "Predicted X: %f",
+		target.GetPosition().x + target.GetLinearVelocity().x * prediction);
 
 	return seek.GetSteering();
 }
