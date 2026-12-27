@@ -45,6 +45,9 @@
     <ClCompile Include="kinematicLinearSeek.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="kinematicEvade.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="npc.h">
@@ -78,6 +81,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="kinematicLinearSeek.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="kinematicEvade.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

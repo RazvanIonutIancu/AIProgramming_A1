@@ -56,7 +56,7 @@ KinematicSteeringOutput KinematicFlee::GetSteering()
 
 
 	// This clamps it to max linear velocity too
-	result.linear = Vector2Scale(Vector2Normalize(characterDirection), NPC_MAX_LINEAR_VELOCITY);
+	result.linear = Vector2Scale(Vector2Normalize(characterDirection), NPC_MAX_FLEE_LINEAR_VELOCITY);
 
 
 	// Rotation

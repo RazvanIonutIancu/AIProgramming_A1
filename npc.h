@@ -12,7 +12,7 @@ private:
 	Vector2 linearVelocity{ 0, 0 };
 	float angularVelocity = 0.0f;
 
-
+	bool isFleeing = false;
 
 public:
 
@@ -43,6 +43,8 @@ public:
 
 	Vector2 GetFrontalVector();
 
+	bool GetIsFleeing();
+	void SetIsFleeing(bool newBool);
 
 
 	/////////////////////////////////////

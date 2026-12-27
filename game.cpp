@@ -7,6 +7,7 @@
 #include "kinematicArrive.h"
 #include "kinematicWander.h"
 #include "kinematicPursue.h"
+#include "kinematicEvade.h"
 #include "database.h"
 
 //#define SEEK
@@ -14,12 +15,14 @@
 //#define ARRIVE
 //#define WANDER
 
-#define PURSUE
-//#define EVADE
+//#define PURSUE
+#define EVADE
 
 
 
 bool isLeft = false;
+
+bool firstFrame = true;
 
 #if !defined(PURSUE) && !defined(EVADE)  
 void Game(Database& database)
@@ -152,6 +155,61 @@ void Game(Database& database)
 
 
 	database.GetNpc(0).Update(pursue.GetSteering(), deltaTime);
+
+}
+#endif
+
+
+
+
+
+
+
+
+#if defined(EVADE)
+void Game(Database& database)
+{
+	float deltaTime = GetFrameTime();
+	Npc targetPos;
+
+
+
+
+	if (isLeft)
+	{
+		targetPos.SetPosition(Vector2(SCREEN_WIDTH * 0.1f, SCREEN_HEIGHT * 0.1f));
+		if (database.GetNpc(1).GetPosition().x <= targetPos.GetPosition().x)
+		{
+			isLeft = false;
+		}
+	}
+	else
+	{
+		targetPos.SetPosition(Vector2(SCREEN_WIDTH * 0.9f, SCREEN_HEIGHT * 0.1f));
+		if (database.GetNpc(1).GetPosition().x >= targetPos.GetPosition().x)
+		{
+			isLeft = true;
+		}
+	}
+
+	// Make the targetnpcchase the main npc
+	KinematicArrive arriveTargetNpc;
+	arriveTargetNpc.SetCharacter(database.GetNpc(1));
+	arriveTargetNpc.SetTarget(database.GetNpc(0));
+	database.GetNpc(1).Update(arriveTargetNpc.GetSteering(), deltaTime);
+
+
+	// Evade the targetNpc
+	if (firstFrame)
+	{
+		database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.5f, SCREEN_HEIGHT * 0.5f));
+		firstFrame = false;
+	}
+	KinematicEvade evade = KinematicEvade(database.GetNpc(0), database.GetNpc(1));
+
+
+
+	database.GetNpc(0).Update(evade.GetSteering(), deltaTime);
 
 }
 #endif

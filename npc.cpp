@@ -47,7 +47,10 @@ Vector2 Npc::GetLinearVelocity() const
 
 void Npc::SetLinearVelocity(Vector2 newVelocity)
 {
-	linearVelocity = (Vector2Length(newVelocity) <= NPC_MAX_LINEAR_VELOCITY) ? newVelocity : Vector2Scale(Vector2Normalize(newVelocity), NPC_MAX_LINEAR_VELOCITY);
+	linearVelocity = newVelocity;
+		
+		
+		//(Vector2Length(newVelocity) <= NPC_MAX_LINEAR_VELOCITY) ? newVelocity : Vector2Scale(Vector2Normalize(newVelocity), NPC_MAX_LINEAR_VELOCITY);
 }
 
 
@@ -74,6 +77,16 @@ Vector2 Npc::GetFrontalVector()
 	return Vector2Normalize(frontVector);
 }
 
+
+bool Npc::GetIsFleeing()
+{
+	return isFleeing;
+}
+void Npc::SetIsFleeing(bool newBool)
+{
+	isFleeing = newBool;
+}
+
 /////////////////////////////////////
 /////////////////////////////////////
 // 
@@ -92,15 +105,17 @@ void Npc::Update(const KinematicSteeringOutput& steering, float deltaTime)
 	//SetLinearVelocity(newVelocity);
 	
 	// This
-	if (Vector2Length(steering.linear) > Vector2Length(GetLinearVelocity()) + NPC_LINEAR_ACCELERATION * deltaTime)
-	{
-		Vector2 direction = Vector2Normalize(Vector2Subtract(steering.linear, GetLinearVelocity()));
-		SetLinearVelocity(Vector2Add(GetLinearVelocity(), Vector2Scale(direction, NPC_LINEAR_ACCELERATION * deltaTime)));
-	}
-	else
-	{
-		SetLinearVelocity(steering.linear);
-	}
+
+
+	//if (Vector2Length(steering.linear) > Vector2Length(GetLinearVelocity()) + NPC_LINEAR_ACCELERATION * deltaTime)
+	//{
+	//	Vector2 direction = Vector2Normalize(Vector2Subtract(steering.linear, GetLinearVelocity()));
+	//	SetLinearVelocity(Vector2Add(GetLinearVelocity(), Vector2Scale(direction, NPC_LINEAR_ACCELERATION * deltaTime)));
+	//}
+	//else
+	//{
+	SetLinearVelocity(steering.linear);
+	//}
 
 	SetAngularVelocity(steering.angular);
 

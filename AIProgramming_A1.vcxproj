@@ -146,6 +146,7 @@
     <ClCompile Include="database.cpp" />
     <ClCompile Include="game.cpp" />
     <ClCompile Include="kinematicArrive.cpp" />
+    <ClCompile Include="kinematicEvade.cpp" />
     <ClCompile Include="kinematicFlee.cpp" />
     <ClCompile Include="kinematicLinearSeek.cpp" />
     <ClCompile Include="kinematicPursue.cpp" />
@@ -159,6 +160,7 @@
     <ClInclude Include="game.h" />
     <ClInclude Include="globals.h" />
     <ClInclude Include="kinematicArrive.h" />
+    <ClInclude Include="kinematicEvade.h" />
     <ClInclude Include="kinematicFlee.h" />
     <ClInclude Include="kinematicLinearSeek.h" />
     <ClInclude Include="kinematicPursue.h" />

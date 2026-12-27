@@ -13,7 +13,7 @@ class KinematicArrive
 	Npc character;
 	Npc target;
 
-	float maxSpeed = NPC_MAX_ANGULAR_VELOCITY;
+	float maxSpeed = NPC_MAX_LINEAR_VELOCITY;
 	float satisfactionRadius = 100.0f;
 	float timeToTarget = 1.0f;
 
