@@ -9,6 +9,7 @@
 #include "kinematicPursue.h"
 #include "kinematicEvade.h"
 #include "database.h"
+#include "game.h"
 
 //#define SEEK
 //#define FLEE
@@ -16,13 +17,281 @@
 //#define WANDER
 
 //#define PURSUE
-#define EVADE
-
+//#define EVADE
 
 
 bool isLeft = false;
-
 bool firstFrame = true;
+float counter = 0.0f;
+
+
+float textPositionX = SCREEN_WIDTH / 6.0f;
+float textOffsetX = 0.3f;
+float textPositionY = SCREEN_HEIGHT * 0.95f;
+
+enum ShowcaseType
+{
+	SEEK,
+	FLEE,
+	ARRIVE,
+	WANDER,
+	PURSUE,
+	EVADE
+};
+
+ShowcaseType showcaseType = SEEK;
+
+
+
+
+
+
+void Game(Database& database)
+{
+	float deltaTime = GetFrameTime();
+
+
+
+	DrawText("1. Seek", textPositionX * textOffsetX, textPositionY, 30, BLACK);
+	DrawText("2. Flee", textPositionX * (textOffsetX + 1.0f), textPositionY, 30, BLACK);
+	DrawText("3. Arrive", textPositionX * (textOffsetX + 2.0f), textPositionY, 30, BLACK);
+	DrawText("4. Wander", textPositionX * (textOffsetX + 3.0f), textPositionY, 30, BLACK);
+	DrawText("5. Pursue", textPositionX * (textOffsetX + 4.0f), textPositionY, 30, BLACK);
+	DrawText("6. Evade", textPositionX * (textOffsetX + 5.0f), textPositionY, 30, BLACK);
+
+	int key = GetKeyPressed();
+
+
+	switch (key)
+	{
+		case KEY_ONE:
+			showcaseType = SEEK;
+			firstFrame = true;
+			break;
+
+		case KEY_TWO:
+			showcaseType = FLEE;
+			firstFrame = true;
+			break;
+
+		case KEY_THREE:
+			showcaseType = ARRIVE;
+			firstFrame = true;
+			break;
+
+		case KEY_FOUR:
+			showcaseType = WANDER;
+			firstFrame = true;
+			break;
+
+		case KEY_FIVE:
+			showcaseType = PURSUE;
+			firstFrame = true;
+			break;
+
+		case KEY_SIX:
+			showcaseType = EVADE;
+			firstFrame = true;
+			break;
+
+		default:
+			break;
+	} // Key switch
+
+
+
+
+
+	switch (showcaseType)
+	{
+		case SEEK:
+			CaseSeek(database, deltaTime);
+			break;
+
+		case FLEE:
+			CaseFlee(database, deltaTime);
+			break;
+
+		case ARRIVE:
+			CaseArrive(database, deltaTime);
+			break;
+
+		case WANDER:
+			CaseWander(database, deltaTime);
+			break;
+
+		case PURSUE:
+			CasePursue(database, deltaTime);
+			break;
+
+		case EVADE:
+			CaseEvade(database, deltaTime);
+			break;
+	} // Key showcaseType
+
+
+
+
+
+
+
+
+
+
+
+
+
+} // Game
+
+
+
+
+
+/////////////////////////
+//
+// HELP FUNCTIONS
+//
+/////////////////////////
+
+
+
+void CaseSeek(Database& database, float deltaTime)
+{
+
+	DrawText("1. Seek", textPositionX * textOffsetX, textPositionY, 30, RED);
+
+	// Reset positions
+	if (firstFrame)
+	{
+		// Reset seeker position
+		database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.5f, SCREEN_HEIGHT * 0.8f));
+		database.GetNpc(0).SetRotation(NPC_DEFAULT_ROTATION);
+
+
+		// Reset target position
+		float rng = (float)(GetRandomValue(10, 9990) / 10000.0f);
+		database.GetNpc(1).SetPosition(Vector2(SCREEN_WIDTH * rng, SCREEN_HEIGHT * 0.1f));
+
+		firstFrame = false;
+	}
+
+	// Drawing the target
+	float targetPosX = database.GetNpc(1).GetPosition().x;
+	float targetPosY = database.GetNpc(1).GetPosition().y;
+	DrawCircle(targetPosX, targetPosY, 10, RED);
+
+	KinematicSeek seek;
+	seek.SetCharacter(database.GetNpc(0));
+	seek.SetTarget(database.GetNpc(1));
+
+	database.GetNpc(0).Update(seek.GetSteering(), deltaTime);
+
+	// Reset positions when reaching target
+	if (database.GetNpc(0).GetPosition().y <= database.GetNpc(1).GetPosition().y)
+	{
+		firstFrame = true;
+	}
+
+} // CaseSeek
+
+
+
+void CaseFlee(Database& database, float deltaTime)
+{
+	DrawText("2. Flee", textPositionX * (textOffsetX + 1.0f), textPositionY, 30, RED);
+
+	counter += deltaTime;
+
+	// Reset positions
+	if (firstFrame)
+	{
+		// Reset counter
+		counter = 0.0f;
+
+		// Reset seeker position
+		database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.5f, SCREEN_HEIGHT * 0.5f));
+		database.GetNpc(0).SetRotation(NPC_DEFAULT_ROTATION);
+
+		firstFrame = false;
+	}
+
+	if (counter > 0.5f)
+	{
+		counter = 0.0f;
+	}
+
+	if (counter == 0.0f)
+	{
+		// Reset target position
+		float rngX = (float)(GetRandomValue(2000, 8000) / 10000.0f);
+		float rngY = (float)(GetRandomValue(2000, 8000) / 10000.0f);
+		database.GetNpc(1).SetPosition(Vector2(SCREEN_WIDTH * rngX, SCREEN_HEIGHT * rngY));
+	}
+
+
+	// Drawing the target
+	float targetPosX = database.GetNpc(1).GetPosition().x;
+	float targetPosY = database.GetNpc(1).GetPosition().y;
+	DrawCircle(targetPosX, targetPosY, 10, RED);
+
+	KinematicFlee flee;
+	flee.SetCharacter(database.GetNpc(0));
+	flee.SetTarget(database.GetNpc(1));
+
+	database.GetNpc(0).Update(flee.GetSteering(), deltaTime);
+
+	// Reset positions
+	if (database.GetNpc(0).GetPosition().x < 0.0f ||
+		database.GetNpc(0).GetPosition().x > SCREEN_WIDTH ||
+		database.GetNpc(0).GetPosition().y < 0.0f ||
+		database.GetNpc(0).GetPosition().y > SCREEN_HEIGHT
+		)
+	{
+		firstFrame = true;
+	}
+
+
+} // CaseFlee
+
+
+
+
+
+
+void CaseArrive(Database& database, float deltaTime)
+{
+
+}
+
+
+
+void CaseWander(Database& database, float deltaTime)
+{
+
+}
+
+
+
+void CasePursue(Database& database, float deltaTime)
+{
+
+}
+
+
+
+void CaseEvade(Database& database, float deltaTime)
+{
+
+
+
+
+}
+
+
+
+
+
+/*
 
 #if !defined(PURSUE) && !defined(EVADE)  
 void Game(Database& database)
@@ -213,3 +482,5 @@ void Game(Database& database)
 
 }
 #endif
+
+*/

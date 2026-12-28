@@ -1,8 +1,9 @@
 #pragma once
 
 
-const float NPC_MAX_LINEAR_VELOCITY = 100.0f;
+const float NPC_MAX_LINEAR_VELOCITY = 200.0f;
 const float NPC_MAX_FLEE_LINEAR_VELOCITY = NPC_MAX_LINEAR_VELOCITY * 2.0f;
+const float NPC_DEFAULT_ROTATION = -PI / 2.0f;
 const float NPC_MAX_ANGULAR_VELOCITY = 5.0f;
 const float NPC_ANGULAR_VELOCITY_MULTIPLIER = 3.0f;
 const float NPC_LINEAR_ACCELERATION = 500.0f;

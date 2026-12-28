@@ -8,7 +8,7 @@ class Npc
 {
 private:
 	Vector2 position = { SCREEN_WIDTH * 0.5f, SCREEN_HEIGHT * 0.8f };
-	float rotation = -PI / 2;
+	float rotation = NPC_DEFAULT_ROTATION;
 	Vector2 linearVelocity{ 0, 0 };
 	float angularVelocity = 0.0f;
 
