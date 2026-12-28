@@ -208,7 +208,7 @@ void CaseFlee(Database& database, float deltaTime)
 		// Reset counter
 		counter = 0.0f;
 
-		// Reset seeker position
+		// Reset main NPC position
 		database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.5f, SCREEN_HEIGHT * 0.5f));
 		database.GetNpc(0).SetRotation(NPC_DEFAULT_ROTATION);
 
@@ -261,21 +261,162 @@ void CaseFlee(Database& database, float deltaTime)
 void CaseArrive(Database& database, float deltaTime)
 {
 
-}
+
+	DrawText("3. Arrive", textPositionX * (textOffsetX + 2.0f), textPositionY, 30, RED);
+
+	// Reset positions
+	if (firstFrame)
+	{
+		// Reset seeker position
+		database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.5f, SCREEN_HEIGHT * 0.8f));
+		database.GetNpc(0).SetRotation(NPC_DEFAULT_ROTATION);
+
+
+		// Reset target position
+		float rng = (float)(GetRandomValue(10, 9990) / 10000.0f);
+		database.GetNpc(1).SetPosition(Vector2(SCREEN_WIDTH * rng, SCREEN_HEIGHT * 0.1f));
+
+		firstFrame = false;
+	}
+
+	// Drawing the target
+	float targetPosX = database.GetNpc(1).GetPosition().x;
+	float targetPosY = database.GetNpc(1).GetPosition().y;
+	DrawCircle(targetPosX, targetPosY, 10, RED);
+
+	KinematicArrive arrive;
+	arrive.SetCharacter(database.GetNpc(0));
+	arrive.SetTarget(database.GetNpc(1));
+
+	database.GetNpc(0).Update(arrive.GetSteering(), deltaTime);
+
+	// Reset positions when reaching target
+	float distance = Vector2Length(Vector2Subtract(database.GetNpc(1).GetPosition(), database.GetNpc(0).GetPosition()));
+
+
+	if (distance < arrive.GetStopRadius())
+	{
+		firstFrame = true;
+	}
+} // Case Arrive
 
 
 
 void CaseWander(Database& database, float deltaTime)
 {
+	DrawText("4. Wander", textPositionX * (textOffsetX + 3.0f), textPositionY, 30, RED);
 
-}
+	// Reset positions
+	if (firstFrame)
+	{
+		// Reset npc position
+		int rng = GetRandomValue(0, 3);
+
+		switch (rng)
+		{
+		case 0:
+			database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.2f, SCREEN_HEIGHT * 0.8f));
+			database.GetNpc(0).SetRotation(7 * PI / 4);
+			break;
+		case 1:
+			database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.2f, SCREEN_HEIGHT * 0.2f));
+			database.GetNpc(0).SetRotation(PI / 4);
+			break;
+		case 2:
+			database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.8f, SCREEN_HEIGHT * 0.2f));
+			database.GetNpc(0).SetRotation(3 * PI / 4);
+			break;
+		case 3:
+			database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.8f, SCREEN_HEIGHT * 0.8f));
+			database.GetNpc(0).SetRotation(5 * PI / 4);
+			break;
+		}
+
+
+		firstFrame = false;
+	}
+
+
+	KinematicWander wander;
+	wander.SetCharacter(database.GetNpc(0));
+	wander.SetTarget(database.GetNpc(1));
+
+	database.GetNpc(0).Update(wander.GetSteering(), deltaTime);
+
+	// Reset position
+	if (database.GetNpc(0).GetPosition().x < 0.0f ||
+		database.GetNpc(0).GetPosition().x > SCREEN_WIDTH ||
+		database.GetNpc(0).GetPosition().y < 0.0f ||
+		database.GetNpc(0).GetPosition().y > SCREEN_HEIGHT
+		)
+	{
+		firstFrame = true;
+	}
+
+} // Case Wander
 
 
 
 void CasePursue(Database& database, float deltaTime)
 {
+	// Reset positions
+	if (firstFrame)
+	{
+		// Reset main NPC position
+		database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.5f, SCREEN_HEIGHT * 0.8f));
+		database.GetNpc(0).SetRotation(NPC_DEFAULT_ROTATION);
 
-}
+		// Reset target position
+		database.GetNpc(1).SetPosition(Vector2(Vector2(SCREEN_WIDTH * 0.1f, SCREEN_HEIGHT * 0.1f)));
+
+		firstFrame = false;
+	}
+
+
+
+	// Setting a position for the target to seek
+	Npc targetPos;
+
+	if (isLeft)
+	{
+		targetPos.SetPosition(Vector2(SCREEN_WIDTH * 0.1f, SCREEN_HEIGHT * 0.1f));
+		if (database.GetNpc(1).GetPosition().x <= targetPos.GetPosition().x)
+		{
+			isLeft = false;
+		}
+	}
+	else
+	{
+		targetPos.SetPosition(Vector2(SCREEN_WIDTH * 0.9f, SCREEN_HEIGHT * 0.1f));
+		if (database.GetNpc(1).GetPosition().x >= targetPos.GetPosition().x)
+		{
+			isLeft = true;
+		}
+	}
+
+
+	// Make the targetnpc move continuously
+	KinematicLinearSeek seekTargetNpc = KinematicLinearSeek(database.GetNpc(1), targetPos);
+	database.GetNpc(1).Update(seekTargetNpc.GetSteering(), deltaTime);
+
+
+	// Pursue the targetNpc
+	KinematicPursue pursue;
+	pursue.SetCharacter(database.GetNpc(0));
+	pursue.SetTarget(database.GetNpc(1));
+
+
+	database.GetNpc(0).Update(pursue.GetSteering(), deltaTime);
+
+
+
+	// Reset pursuer position
+	if (database.GetNpc(0).GetPosition().y <= database.GetNpc(1).GetPosition().y)
+	{
+		database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.5f, SCREEN_HEIGHT * 0.8f));
+		database.GetNpc(0).SetRotation(NPC_DEFAULT_ROTATION);
+	}
+} // CasePursue
 
 
 
@@ -285,7 +426,7 @@ void CaseEvade(Database& database, float deltaTime)
 
 
 
-}
+} // CaseEvade
 
 
 

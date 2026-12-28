@@ -15,8 +15,8 @@ class KinematicWander
 	Npc target;
 
 	float wanderOffset = 500.0f;
-	float wanderRadius = 500.0f;
-	float wanderRate = 1.5f;
+	float wanderRadius = 200.0f;
+	float wanderRate = PI;
 	float wanderOrientation = 0.0f;
 	float maxAcceleration = NPC_LINEAR_ACCELERATION * 0.2f;
 

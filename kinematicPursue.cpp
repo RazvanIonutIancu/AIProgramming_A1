@@ -75,7 +75,7 @@ KinematicSteeringOutput KinematicPursue::GetSteering()
 	targetPos.SetPosition(Vector2Add(target.GetPosition(), Vector2Scale(target.GetLinearVelocity(), prediction)));
 	seek.SetTarget(targetPos);
 
-
+	DrawCircle(targetPos.GetPosition().x, targetPos.GetPosition().y, 10, RED);
 
 
 	return seek.GetSteering();

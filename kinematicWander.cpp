@@ -6,9 +6,6 @@
 
 
 
-
-
-
 /////////////////////////////////////
 /////////////////////////////////////
 // 
@@ -160,6 +157,12 @@ KinematicSteeringOutput KinematicWander::GetSteering()
 
 	result.linear = Vector2Scale(character.GetFrontalVector(), GetMaxAcceleration());
 	
+
+	// DEBUG draw
+	Vector2 circleCenter = character.GetPosition() + Vector2Scale(character.GetFrontalVector(), wanderOffset);
+	DrawCircleLines(circleCenter.x, circleCenter.y, wanderRadius, BLUE);
+	DrawCircle(targetPosition.x, targetPosition.y, 10, RED);
+
 
 
 	return result;

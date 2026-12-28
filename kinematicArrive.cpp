@@ -42,6 +42,11 @@ float KinematicArrive::GetSatisfactionRadius()
 	return satisfactionRadius;
 }
 
+float KinematicArrive::GetStopRadius()
+{
+	return stopRadius;
+}
+
 float KinematicArrive::GetTimeToTarget()
 {
 	return timeToTarget;
@@ -103,7 +108,7 @@ KinematicSteeringOutput KinematicArrive::GetSteering()
 	}
 	else
 	{
-		if (Vector2Length(characterDirection) < GetSatisfactionRadius() * 0.3f)
+		if (Vector2Length(directionToTarget) < GetStopRadius())
 		{
 			result.linear = { 0.0f, 0.0f };
 		}

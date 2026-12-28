@@ -14,7 +14,8 @@ class KinematicArrive
 	Npc target;
 
 	float maxSpeed = NPC_MAX_LINEAR_VELOCITY;
-	float satisfactionRadius = 100.0f;
+	const float satisfactionRadius = 100.0f;
+	float stopRadius = satisfactionRadius * 0.5f;
 	float timeToTarget = 1.0f;
 
 public:
@@ -37,6 +38,8 @@ public:
 	void SetTarget(Npc newTarget);
 
 	float GetSatisfactionRadius();
+
+	float GetStopRadius();
 
 	float GetTimeToTarget();
 

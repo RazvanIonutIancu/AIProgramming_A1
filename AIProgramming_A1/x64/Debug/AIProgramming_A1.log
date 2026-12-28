@@ -19,4 +19,10 @@ C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(201,60): wa
 C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(201,36): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
 C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(235,25): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
 C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(235,13): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(265,62): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(265,38): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(285,25): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(285,13): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(307,62): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(307,38): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
   AIProgramming_A1.vcxproj -> C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\x64\Debug\AIProgramming_A1.exe
