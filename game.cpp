@@ -359,6 +359,8 @@ void CaseWander(Database& database, float deltaTime)
 
 void CasePursue(Database& database, float deltaTime)
 {
+	DrawText("5. Pursue", textPositionX * (textOffsetX + 4.0f), textPositionY, 30, RED);
+
 	// Reset positions
 	if (firstFrame)
 	{
@@ -422,9 +424,64 @@ void CasePursue(Database& database, float deltaTime)
 
 void CaseEvade(Database& database, float deltaTime)
 {
+	DrawText("6. Evade", textPositionX * (textOffsetX + 5.0f), textPositionY, 30, RED);
+
+	if (firstFrame)
+	{
+
+		// Reset main npc position
+		database.GetNpc(0).SetPosition(Vector2(SCREEN_WIDTH * 0.5f, SCREEN_HEIGHT * 0.5f));
+		database.GetNpc(0).SetRotation(NPC_DEFAULT_ROTATION);
+
+		// Reset chasing npc position
+		int rng = GetRandomValue(0, 3);
+
+		switch (rng)
+		{
+		case 0:
+			database.GetNpc(1).SetPosition(Vector2(SCREEN_WIDTH * 0.2f, SCREEN_HEIGHT * 0.8f));
+			database.GetNpc(1).SetRotation(7 * PI / 4);
+			break;
+		case 1:
+			database.GetNpc(1).SetPosition(Vector2(SCREEN_WIDTH * 0.2f, SCREEN_HEIGHT * 0.2f));
+			database.GetNpc(1).SetRotation(PI / 4);
+			break;
+		case 2:
+			database.GetNpc(1).SetPosition(Vector2(SCREEN_WIDTH * 0.8f, SCREEN_HEIGHT * 0.2f));
+			database.GetNpc(1).SetRotation(3 * PI / 4);
+			break;
+		case 3:
+			database.GetNpc(1).SetPosition(Vector2(SCREEN_WIDTH * 0.8f, SCREEN_HEIGHT * 0.8f));
+			database.GetNpc(1).SetRotation(5 * PI / 4);
+			break;
+		}
+
+
+		firstFrame = false;
+	}
 
 
 
+	// Make the chasing npc chase the main npc
+	KinematicArrive arriveTargetNpc;
+	arriveTargetNpc.SetCharacter(database.GetNpc(1));
+	arriveTargetNpc.SetTarget(database.GetNpc(0));
+	database.GetNpc(1).Update(arriveTargetNpc.GetSteering(), deltaTime);
+
+	KinematicEvade evade = KinematicEvade(database.GetNpc(0), database.GetNpc(1));
+
+	database.GetNpc(0).Update(evade.GetSteering(), deltaTime);
+
+
+	// Reset position
+	if (database.GetNpc(0).GetPosition().x < 0.0f ||
+		database.GetNpc(0).GetPosition().x > SCREEN_WIDTH ||
+		database.GetNpc(0).GetPosition().y < 0.0f ||
+		database.GetNpc(0).GetPosition().y > SCREEN_HEIGHT
+		)
+	{
+		firstFrame = true;
+	}
 
 } // CaseEvade
 

@@ -25,4 +25,12 @@ C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(285,25): wa
 C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(285,13): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
 C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(307,62): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
 C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(307,38): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(362,62): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(362,38): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(427,61): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\game.cpp(427,37): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  kinematicPursue.cpp
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\kinematicPursue.cpp(78,63): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\kinematicPursue.cpp(78,36): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  Generating Code...
   AIProgramming_A1.vcxproj -> C:\Users\Zacku\Documents\- School Projects\AIProgramming_A1\x64\Debug\AIProgramming_A1.exe

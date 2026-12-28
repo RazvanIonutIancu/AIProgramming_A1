@@ -13,7 +13,7 @@ class KinematicEvade
 
 	float maxPrediction = 3.0f;
 
-	float fleeRadius = 100.0f;
+	float fleeRadius = 150.0f;
 	float safeRadius = 300.0f;
 
 
